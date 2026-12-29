@@ -23,10 +23,10 @@ The fastest and simplest library for SQLite in Node.js. This particular fork sup
   - **SQLite3 Multiple Ciphers** - [`2.7.1`](https://github.com/utelle/SQLite3MultipleCiphers/releases/tag/v2.7.1)
 
 - ### Beta
-  - **better-sqlite3-multiple-ciphers** - [`13.0.4-beta.0`](https://github.com/m4heshd/better-sqlite3-multiple-ciphers/releases/tag/v13.0.4-beta.0)
-  - **better-sqlite3** - [`13.0.3`](https://github.com/JoshuaWise/better-sqlite3/releases/tag/v13.0.3)
-  - **SQLite** - [`3.53.4`](https://www.sqlite.org/releaselog/3_53_4.html)
-  - **SQLite3 Multiple Ciphers** - [`2.4.0`](https://github.com/utelle/SQLite3MultipleCiphers/releases/tag/v2.4.0)
+  - **better-sqlite3-multiple-ciphers** - [`13.2.1-beta.0`](https://github.com/m4heshd/better-sqlite3-multiple-ciphers/releases/tag/v13.2.1-beta.0)
+  - **better-sqlite3** - [`13.2.0`](https://github.com/JoshuaWise/better-sqlite3/releases/tag/v13.2.0)
+  - **SQLite** - [`3.54.1`](https://www.sqlite.org/releaselog/3_54_1.html)
+  - **SQLite3 Multiple Ciphers** - [`2.8.0`](https://github.com/utelle/SQLite3MultipleCiphers/releases/tag/v2.8.0)
 
 ## Help this project stay strong! &#128170;
 
@@ -44,7 +44,7 @@ Other donation methods:
 
 [![ko-fi](https://i.ibb.co/QmQknmc/ko-fi.png)](https://ko-fi.variatix.net/)
 
-[![Donate to m4heshd](https://i.ibb.co/8PgVcwK/Paypal.png)](https://paypal.variatix.net/)
+[![Donate to m4heshd on PayPal](https://i.ibb.co/8PgVcwK/Paypal.png)](https://paypal.variatix.net/)
 
 **Also make sure to support the upstream projects**
 
