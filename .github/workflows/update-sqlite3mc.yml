@@ -10,7 +10,7 @@ on:
         required: true
       sqlite_release_year:
         description: 'SQLite release year'
-        default: '2026'
+        default: '2027'
         required: true
       sqlite_version:
         description: 'SQLite version'
